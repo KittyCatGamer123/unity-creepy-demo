@@ -67,6 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "unity-creepy-demo.slnx",
     "dotnet.enableWorkspaceBasedDevelopment": false
 }
